@@ -1,5 +1,5 @@
 <?php
-require_once 'config/database.php';
+require_once __DIR__ . '/config/database.php';
 
 $sql = "SELECT * FROM FORMATIONS";
 $result = $pdo->query($sql);
@@ -63,7 +63,7 @@ $formations = $result->fetchAll(PDO::FETCH_ASSOC);
                 <div class="stat-icon purple">▤</div>
                 <div class="stat-information">
                     <span class="stat-label">Total des formations</span>
-                    <h2>24</h2>
+                    <h2> <?= count($formations) ?> </h2>
                     <small>Formations enregistrées</small>
                 </div>
             </article>

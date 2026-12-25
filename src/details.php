@@ -1,5 +1,5 @@
 <?php
-require_once 'config/database.php';
+require_once __DIR__ . '/config/database.php';
 
 $id = filter_var($_GET['id'], FILTER_VALIDATE_INT);
 if ($id === false) {
